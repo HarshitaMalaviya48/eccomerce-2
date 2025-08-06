@@ -56,20 +56,29 @@ nav {
   gap: 40px;
 }
 
-.nav-menu a {
+.nav-text{
   font-family: "Outfit";
   font-weight: 500;
   font-size: 16px;
   position: relative;
+  cursor: pointer;
 }
 
-.nav-menu a ::after{
+.nav-text::after{
   content: '';
   position: absolute;
-  width: 50%;
+  width: 0;
   height: 2px;
+  bottom: 0;
+  left: 50%;
   background: black;
-  
+  transition: width .2s;
+  transform: translateX(-50%);
+  margin-bottom: -6px;
+}
+
+.nav-text:hover:after{
+  width: 50%;
 }
 
 /* .nav-menu a:hover {
